@@ -419,14 +419,14 @@
       "updatedAt": "2026-08-07T01:05:33.735Z"
     },
     "react": {
-      "commit": "88b19f0b164483b5dcb35448562dde1318910a81",
+      "commit": "97e16e24ab20ede6589c74d20d97cc37594bb5d9",
       "installedAt": "2026-07-14T15:34:52.165Z",
-      "skillFolderHash": "724f61b87be47ed73d476ff33a394ecfa706ffac",
+      "skillFolderHash": "b2a078c0252501262d4cf74d1b19125cc8f04463",
       "skillPath": ".agents/skills/react/SKILL.md",
       "source": "lobehub/lobe-chat",
       "sourceType": "github",
       "sourceUrl": "https://github.com/lobehub/lobe-chat.git",
-      "updatedAt": "2026-12-02T14:11:00.366Z"
+      "updatedAt": "2026-12-03T14:11:49.785Z"
     },
     "react-doctor": {
       "commit": "81fa47f3238f5fd19e74940bda41258c4d581ffb",
@@ -458,14 +458,15 @@
       "updatedAt": "2026-07-14T15:36:00.960Z"
     },
     "test-audit": {
+      "commit": "403694476bce0512cfd1b51cf4ac84f3b14b26b8",
       "installedAt": "2026-09-29T14:20:03.334Z",
       "ref": "main",
-      "skillFolderHash": "82367863dec20b463d0c361d0c754c728bed5827",
+      "skillFolderHash": "583130e423f310a5a8a188a01cb0759458eff477",
       "skillPath": ".agents/skills/test-audit/SKILL.md",
       "source": "openclaw/openclaw",
       "sourceType": "github",
       "sourceUrl": "https://github.com/openclaw/openclaw.git",
-      "updatedAt": "2026-10-19T03:29:21.364Z"
+      "updatedAt": "2026-12-03T14:11:52.265Z"
     }
   },
   "version": 3
