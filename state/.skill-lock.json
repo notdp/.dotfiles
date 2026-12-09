@@ -136,8 +136,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-approval.tar.gz",
-      "updatedAt": "2026-11-19T01:09:04.611Z",
-      "wellKnownDigest": "sha256:cae764fd6dbebb486520f84929f51215c03f5d56c444e804312398c91ed55c04"
+      "updatedAt": "2026-12-09T14:45:22.426Z",
+      "wellKnownDigest": "sha256:bebbc3226c6f5d769f2250387a88547aa18a6c0e44f4ac9fb5aec71c83387cbe"
     },
     "lark-apps": {
       "installedAt": "2026-09-02T13:34:09.153Z",
@@ -146,8 +146,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-apps.tar.gz",
-      "updatedAt": "2026-11-19T01:09:08.598Z",
-      "wellKnownDigest": "sha256:31c131edb26dcc4fcdca598f292c5330af02ff7c777ef2f93c2ef4b9fa0be515"
+      "updatedAt": "2026-12-09T14:45:22.664Z",
+      "wellKnownDigest": "sha256:cbee792b3bb0fd41c673fd409011dd97b871495739c30ed167b7c44dc33fbea0"
     },
     "lark-attendance": {
       "installedAt": "2026-09-02T13:34:09.154Z",
@@ -156,8 +156,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-attendance.tar.gz",
-      "updatedAt": "2026-11-19T01:09:08.621Z",
-      "wellKnownDigest": "sha256:7b08493c9c9ebf446262458abf754c5a11aff7992457995e2d6c342ed20a132a"
+      "updatedAt": "2026-12-09T14:45:22.670Z",
+      "wellKnownDigest": "sha256:e283b974584c462929b688c94ca372b7ae1c7e10c34336359014977fd32f11a3"
     },
     "lark-base": {
       "installedAt": "2026-07-14T15:48:26.431Z",
@@ -166,8 +166,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-base.tar.gz",
-      "updatedAt": "2026-11-19T01:09:05.064Z",
-      "wellKnownDigest": "sha256:57c1a216febcdad00ffbf81b0512f0cefdaeb70a6f0c91010a3408f11cdd6991"
+      "updatedAt": "2026-12-09T14:45:22.835Z",
+      "wellKnownDigest": "sha256:a39e6f47aace929e12eb11aa80dccb0a489a7b8c69c3ab0608a4f099aa067262"
     },
     "lark-calendar": {
       "installedAt": "2026-09-02T13:34:09.187Z",
@@ -176,8 +176,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-calendar.tar.gz",
-      "updatedAt": "2026-11-19T01:09:08.783Z",
-      "wellKnownDigest": "sha256:e4782a03d52aef57fb0db770219c929df3e9c194d289277eab0b169606eec410"
+      "updatedAt": "2026-12-09T14:45:22.880Z",
+      "wellKnownDigest": "sha256:48ed5a5fbef31b8b940ac824c705719d32bedd09291247c82978f71d5bf75376"
     },
     "lark-contact": {
       "installedAt": "2026-07-14T15:48:26.431Z",
@@ -186,8 +186,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-contact.tar.gz",
-      "updatedAt": "2026-11-19T01:09:05.126Z",
-      "wellKnownDigest": "sha256:2b056de8741eec24a67f4251765d440614f02984ead54b9944d505c8e32e6f81"
+      "updatedAt": "2026-12-09T14:45:22.894Z",
+      "wellKnownDigest": "sha256:4042276859d179e26ff0a82bb871f486a73d18c3ae45a2bb4425ee162b68398a"
     },
     "lark-doc": {
       "installedAt": "2026-07-14T15:48:26.431Z",
@@ -196,8 +196,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-doc.tar.gz",
-      "updatedAt": "2026-11-19T01:09:05.332Z",
-      "wellKnownDigest": "sha256:a39627d32fb850951bb8e7e3621c6a0bed9c29532a9f880dc0389f00b7202444"
+      "updatedAt": "2026-12-09T14:45:22.938Z",
+      "wellKnownDigest": "sha256:465aedd3c77025d84b04d8629f133a713e2dfaa8d305f2d77909673298562c50"
     },
     "lark-drive": {
       "installedAt": "2026-08-11T04:18:43.471Z",
@@ -206,8 +206,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-drive.tar.gz",
-      "updatedAt": "2026-11-19T01:09:07.977Z",
-      "wellKnownDigest": "sha256:fb5eccd2f0cf48e038f52a7bb4b6d3eda28f573b2b56ddf0215b0cd2b2db7145"
+      "updatedAt": "2026-12-09T14:45:23.160Z",
+      "wellKnownDigest": "sha256:1689c968a8ef2d9ad30929a96bb42793c6fb217156a735a98cf5c846a7c483b1"
     },
     "lark-event": {
       "installedAt": "2026-07-14T15:48:26.432Z",
@@ -216,8 +216,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-event.tar.gz",
-      "updatedAt": "2026-11-19T01:09:05.446Z",
-      "wellKnownDigest": "sha256:e13785f34b08ccff78bcada3ae597b5e1f0c282370824192f2f67d3cecc3629e"
+      "updatedAt": "2026-12-09T14:45:23.193Z",
+      "wellKnownDigest": "sha256:707b5ae30a50178b3c8932676c74ee87b90a7874dbda1c193f32d24931f1cfcc"
     },
     "lark-im": {
       "installedAt": "2026-07-14T15:48:26.432Z",
@@ -226,8 +226,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-im.tar.gz",
-      "updatedAt": "2026-11-19T01:09:06.207Z",
-      "wellKnownDigest": "sha256:a64714079760310fa712db512a91eabeb4fe5d03131e77ce5040de8369e11eb6"
+      "updatedAt": "2026-12-09T14:45:23.373Z",
+      "wellKnownDigest": "sha256:9aca0127f38db8487faf4162d8302f5af173eaa6064f38d8621a240869d4a7ed"
     },
     "lark-mail": {
       "installedAt": "2026-09-02T13:34:09.190Z",
@@ -236,8 +236,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-mail.tar.gz",
-      "updatedAt": "2026-11-19T01:09:09.249Z",
-      "wellKnownDigest": "sha256:63360c44f9335d4d6028e45dbeb50e97e21ec5eaa6ac10cd62ceebd10eb2369e"
+      "updatedAt": "2026-12-09T14:45:23.532Z",
+      "wellKnownDigest": "sha256:c4b6c92d72bc20bbb76f13308024528c37dcd6694e47e4cee67ce8c5db665483"
     },
     "lark-markdown": {
       "installedAt": "2026-07-14T15:48:26.433Z",
@@ -246,8 +246,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-markdown.tar.gz",
-      "updatedAt": "2026-11-19T01:09:06.306Z",
-      "wellKnownDigest": "sha256:1bb0cc8e55491f3137039b8328eeb5ad72ef2842c47ab0598cbb079165552f6c"
+      "updatedAt": "2026-12-09T14:45:23.561Z",
+      "wellKnownDigest": "sha256:83e428e660f9341273db91f725da337ad48658e909920de5a80a9285ef224fec"
     },
     "lark-meeting": {
       "installedAt": "2026-09-02T13:34:09.197Z",
@@ -256,8 +256,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-meeting.tar.gz",
-      "updatedAt": "2026-11-19T01:09:09.707Z",
-      "wellKnownDigest": "sha256:28be4a01131f0b174a012147fa664c72655fdc12abc92c6bf7f5abac76e1cea4"
+      "updatedAt": "2026-12-09T14:45:23.657Z",
+      "wellKnownDigest": "sha256:988eb1db973c71c15e6936c2b0cd4bbe18a02d043b5b5104022d6a52a6362851"
     },
     "lark-minutes": {
       "installedAt": "2026-09-02T13:34:09.202Z",
@@ -276,8 +276,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-note.tar.gz",
-      "updatedAt": "2026-11-19T01:09:09.758Z",
-      "wellKnownDigest": "sha256:4dd4e9b238ab1ed0bee5b192dc20195fd25e452447b6bf66b8308a314d89f8a3"
+      "updatedAt": "2026-12-09T14:45:23.662Z",
+      "wellKnownDigest": "sha256:e680d311199ccf27697683d94cf5bb0fe26a12a16a9ee6806d21115d11d095ca"
     },
     "lark-okr": {
       "installedAt": "2026-09-02T13:34:09.207Z",
@@ -286,8 +286,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-okr.tar.gz",
-      "updatedAt": "2026-11-19T01:09:10.100Z",
-      "wellKnownDigest": "sha256:95be6b687fc7320139a3ec1d5c79efce6d3e52f1683d9a5141a35e39c49b4967"
+      "updatedAt": "2026-12-09T14:45:23.747Z",
+      "wellKnownDigest": "sha256:dabc40b62970520339fad478960f422fa99b79212b5df4a55a1cf3bacdc57d29"
     },
     "lark-openapi-explorer": {
       "installedAt": "2026-07-14T15:48:26.433Z",
@@ -296,8 +296,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-openapi-explorer.tar.gz",
-      "updatedAt": "2026-11-19T01:09:06.333Z",
-      "wellKnownDigest": "sha256:001092a99094c6140f5926cbe38e28cb271e23fb46c6ef986838fecc1a823f03"
+      "updatedAt": "2026-12-09T14:45:23.754Z",
+      "wellKnownDigest": "sha256:6d28cd382a19b9a12861da5e6d5342e3cd01162f935653a99e8fb0826abd49e0"
     },
     "lark-shared": {
       "installedAt": "2026-07-14T15:48:26.434Z",
@@ -306,8 +306,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-shared.tar.gz",
-      "updatedAt": "2026-11-19T01:09:06.436Z",
-      "wellKnownDigest": "sha256:06dd70224e16dc205d68e9b24a91e1191dd484733a0894d2b51e23897cba601f"
+      "updatedAt": "2026-12-09T14:45:23.778Z",
+      "wellKnownDigest": "sha256:85138be1aa15af4b37088218693094595f50fbb7f2cfcbb5932497ca03e92a8a"
     },
     "lark-sheets": {
       "installedAt": "2026-07-14T15:48:26.434Z",
@@ -316,8 +316,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-sheets.tar.gz",
-      "updatedAt": "2026-11-19T01:09:06.864Z",
-      "wellKnownDigest": "sha256:4b80812d3e5b7ddea3be21a79ec51fa3e6c58793c99a83aaf704985f8ef223a2"
+      "updatedAt": "2026-12-09T14:45:23.911Z",
+      "wellKnownDigest": "sha256:570254fc9188fec39b0ccbd061418a104537a6b95427d62d1b229f3f5fa90c74"
     },
     "lark-skill-maker": {
       "installedAt": "2026-09-02T13:34:09.208Z",
@@ -326,8 +326,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-skill-maker.tar.gz",
-      "updatedAt": "2026-11-19T01:09:10.127Z",
-      "wellKnownDigest": "sha256:6fde1af44031454c7bfe8f3d6ed92e3c57149627b8be767c66f9184c17aea0ed"
+      "updatedAt": "2026-12-09T14:45:23.916Z",
+      "wellKnownDigest": "sha256:e528ddf54014a4b151eed80f6473b55184ceff381c95d4220a06103c1ca98a37"
     },
     "lark-slides": {
       "installedAt": "2026-09-02T13:34:09.209Z",
@@ -336,8 +336,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-slides.tar.gz",
-      "updatedAt": "2026-11-19T01:09:10.817Z",
-      "wellKnownDigest": "sha256:5544b02b1c955524258b292fa5c264043303c1148e42591655576ca4d0ae1c77"
+      "updatedAt": "2026-12-09T14:45:24.106Z",
+      "wellKnownDigest": "sha256:197051618198676a6a91eadd084cd6fd91b92e2164ed9d859869cbab64648efd"
     },
     "lark-task": {
       "installedAt": "2026-07-14T15:48:26.434Z",
@@ -346,8 +346,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-task.tar.gz",
-      "updatedAt": "2026-11-19T01:09:07.101Z",
-      "wellKnownDigest": "sha256:db223c049be756342b8b78f14349c0e6869307912ebc1b88654cfebf0febcb2c"
+      "updatedAt": "2026-12-09T14:45:24.164Z",
+      "wellKnownDigest": "sha256:6d2aa66431d4c0ba270df2d3e2b69538ca6f0cdaa5ac6b35f706d85803a2d499"
     },
     "lark-vc": {
       "installedAt": "2026-09-02T13:34:09.210Z",
@@ -376,8 +376,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-whiteboard.tar.gz",
-      "updatedAt": "2026-11-19T01:09:11.253Z",
-      "wellKnownDigest": "sha256:463e0101f273f5f590dadcba6c59b70144c4b9530399b0ecf59043d89b4b176f"
+      "updatedAt": "2026-12-09T14:45:24.262Z",
+      "wellKnownDigest": "sha256:aadef94903f8d3c2cbab681892834582a5808156affa53fa98bf20e4e3332960"
     },
     "lark-wiki": {
       "installedAt": "2026-07-14T15:48:26.435Z",
@@ -386,8 +386,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-wiki.tar.gz",
-      "updatedAt": "2026-11-19T01:09:07.265Z",
-      "wellKnownDigest": "sha256:575ad060efc74ab127fb555f7a6793412f50f6268ad76025c3abca44be5b0528"
+      "updatedAt": "2026-12-09T14:45:24.304Z",
+      "wellKnownDigest": "sha256:5181411003b31af15b0b7a5a4a01b5643f85c2b8d1d2b7b1af9b12cd37e23885"
     },
     "lark-workflow-meeting-summary": {
       "installedAt": "2026-09-02T13:34:09.211Z",
@@ -396,8 +396,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-workflow-meeting-summary.tar.gz",
-      "updatedAt": "2026-11-19T01:09:11.283Z",
-      "wellKnownDigest": "sha256:ed0ec771921abc4c8e587e88e3e4620614ebf564c12bd5023a36fb9dde82e533"
+      "updatedAt": "2026-12-09T14:45:24.310Z",
+      "wellKnownDigest": "sha256:1b75d9ba1fe0bed01f2eb2abe624652edf74fc42f0307a0f2d55baaf30785e27"
     },
     "lark-workflow-standup-report": {
       "installedAt": "2026-09-02T13:34:09.211Z",
@@ -406,8 +406,8 @@
       "sourceBaseUrl": "https://open.feishu.cn/lark-cli/skills/regular",
       "sourceType": "well-known",
       "sourceUrl": "https://open.feishu.cn/lark-cli/skills/regular/.well-known/agent-skills/lark-workflow-standup-report.tar.gz",
-      "updatedAt": "2026-11-19T01:09:11.311Z",
-      "wellKnownDigest": "sha256:b5e2f1365049d06035f374f06041a396da989819c3a6ad84e9b221ae31af0f01"
+      "updatedAt": "2026-12-09T14:45:24.316Z",
+      "wellKnownDigest": "sha256:abc986c67ee8f3d695efaa99b6256f4387067d10631d93cd358edae9e6e44cd0"
     },
     "polish": {
       "installedAt": "2026-07-23T14:05:57.773Z",
