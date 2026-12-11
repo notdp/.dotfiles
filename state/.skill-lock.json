@@ -120,14 +120,14 @@
       "updatedAt": "2026-10-14T01:10:07.625Z"
     },
     "kumo-design": {
-      "commit": "6b9c344992d8185861d76fe81cffb783449473f9",
+      "commit": "4d0dbb24b676e8fa143d581911b479c3013934ec",
       "installedAt": "2026-09-15T14:04:01.278Z",
-      "skillFolderHash": "c6cea0db07481783db680b763ef3acc331649a4a",
+      "skillFolderHash": "54468c9dbc741a16c9138c7a32a10a9959bcadf3",
       "skillPath": "skills/kumo-design/SKILL.md",
       "source": "cloudflare/kumo",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cloudflare/kumo.git",
-      "updatedAt": "2026-12-02T14:11:00.712Z"
+      "updatedAt": "2026-12-11T01:10:12.016Z"
     },
     "lark-approval": {
       "installedAt": "2026-07-14T15:48:26.429Z",
