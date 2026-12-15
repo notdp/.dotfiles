@@ -120,14 +120,14 @@
       "updatedAt": "2026-10-14T01:10:07.625Z"
     },
     "kumo-design": {
-      "commit": "4d0dbb24b676e8fa143d581911b479c3013934ec",
+      "commit": "f7c629893ae517d0e93fd803f3c7df4372206d68",
       "installedAt": "2026-09-15T14:04:01.278Z",
-      "skillFolderHash": "54468c9dbc741a16c9138c7a32a10a9959bcadf3",
+      "skillFolderHash": "74acbed8aec3bedc3d5b7b34a65b3dfe0b6e5d2c",
       "skillPath": "skills/kumo-design/SKILL.md",
       "source": "cloudflare/kumo",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cloudflare/kumo.git",
-      "updatedAt": "2026-12-11T01:10:12.016Z"
+      "updatedAt": "2026-12-15T01:09:48.633Z"
     },
     "lark-approval": {
       "installedAt": "2026-07-14T15:48:26.429Z",
@@ -419,14 +419,14 @@
       "updatedAt": "2026-08-07T01:05:33.735Z"
     },
     "react": {
-      "commit": "97e16e24ab20ede6589c74d20d97cc37594bb5d9",
+      "commit": "2700a4914f5c14c4f43be408b8ecbf4fcc86e7aa",
       "installedAt": "2026-07-14T15:34:52.165Z",
-      "skillFolderHash": "b2a078c0252501262d4cf74d1b19125cc8f04463",
+      "skillFolderHash": "3953d3a648e2807f2e43521ce405505a3dd4cf65",
       "skillPath": ".agents/skills/react/SKILL.md",
       "source": "lobehub/lobe-chat",
       "sourceType": "github",
       "sourceUrl": "https://github.com/lobehub/lobe-chat.git",
-      "updatedAt": "2026-12-03T14:11:49.785Z"
+      "updatedAt": "2026-12-15T01:09:48.642Z"
     },
     "react-doctor": {
       "commit": "81fa47f3238f5fd19e74940bda41258c4d581ffb",
