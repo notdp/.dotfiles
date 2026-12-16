@@ -30,13 +30,14 @@
       "updatedAt": "2026-10-21T01:10:30.854Z"
     },
     "find-skills": {
+      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
       "installedAt": "2026-07-14T15:33:16.001Z",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-07-14T15:33:16.001Z"
+      "updatedAt": "2026-12-16T03:30:23.644Z"
     },
     "gsap-core": {
       "installedAt": "2026-10-22T11:27:50.063Z",
@@ -419,14 +420,14 @@
       "updatedAt": "2026-08-07T01:05:33.735Z"
     },
     "react": {
-      "commit": "2700a4914f5c14c4f43be408b8ecbf4fcc86e7aa",
+      "commit": "4928cddb5629b7152ef53cc35d0e177d5a18e5cf",
       "installedAt": "2026-07-14T15:34:52.165Z",
-      "skillFolderHash": "3953d3a648e2807f2e43521ce405505a3dd4cf65",
+      "skillFolderHash": "2d71df7b1f3841dba8a928b655fc9fdf25c0df4d",
       "skillPath": ".agents/skills/react/SKILL.md",
       "source": "lobehub/lobe-chat",
       "sourceType": "github",
       "sourceUrl": "https://github.com/lobehub/lobe-chat.git",
-      "updatedAt": "2026-12-15T01:09:48.642Z"
+      "updatedAt": "2026-12-16T03:30:23.657Z"
     },
     "react-doctor": {
       "commit": "81fa47f3238f5fd19e74940bda41258c4d581ffb",
