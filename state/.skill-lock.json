@@ -30,14 +30,14 @@
       "updatedAt": "2026-10-21T01:10:30.854Z"
     },
     "find-skills": {
-      "commit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75",
+      "commit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
       "installedAt": "2026-07-14T15:33:16.001Z",
-      "skillFolderHash": "0608b9862f6392aae590a5c5fc936dd76c7206ad",
+      "skillFolderHash": "6cb366873ddff7901347c9518a34e9c0a828eaa0",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-12-21T03:20:00.611Z"
+      "updatedAt": "2026-12-22T14:14:40.608Z"
     },
     "gsap-core": {
       "installedAt": "2026-10-22T11:27:50.063Z",
