@@ -459,15 +459,15 @@
       "updatedAt": "2026-07-14T15:36:00.960Z"
     },
     "test-audit": {
-      "commit": "1de2c87b7203818275fc32edf49d51ce7d92e3b8",
+      "commit": "872365e6f41f700995ed91c3a167605bdd9dab11",
       "installedAt": "2026-09-29T14:20:03.334Z",
       "ref": "main",
-      "skillFolderHash": "590f1af033a774ab358b843b575d5aa902c58965",
+      "skillFolderHash": "4281f56ac7fdec9ab981b17a411157fa2e58146f",
       "skillPath": ".agents/skills/test-audit/SKILL.md",
       "source": "openclaw/openclaw",
       "sourceType": "github",
       "sourceUrl": "https://github.com/openclaw/openclaw.git",
-      "updatedAt": "2026-12-21T03:20:00.618Z"
+      "updatedAt": "2026-12-23T14:12:13.857Z"
     }
   },
   "version": 3
