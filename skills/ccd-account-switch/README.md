@@ -185,6 +185,27 @@ python3 "$SKILL_DIR"/scripts/pass_fire.py "$SRC" "$DST"
 - **为什么要同版本 Electron**：IndexedDB 的 LevelDB 用 Chromium 自定义排序规则 `idb_cmp1`、值是 V8 序列化，外部 LevelDB 库打不开；版本更高的 Chrome 可能把库格式升级掉、CCD 再读不了。所以从 `Electron Framework` 里读出 CCD 的 Electron 版本（2026-10-20 是 44.7.2 / Chromium 152），按需装到 `~/.cache/ccd-account-switch/electron-<版本>`（约 300MB；npm 有时不跑 electron 的 postinstall，脚本会手动补跑 `install.js`）。CCD 升级换了 Electron 版本会自动装新的。
 - 2026-10-20 实测：真实 CCD 退出后写回 5 个 star，重开后 Starred 显示 6 个；守护进程整条链（延时退出→写 star→重开）用假 CCD 进程 + IndexedDB 副本测过。真切号场景还没跑过。
 
+## 侧栏分区（section）
+
+侧栏里自建的分区和「哪条会话在哪个分区」不在会话索引里，也不在 IndexedDB 里，在 `claude_desktop_config.json` 的 `preferences.epitaxyPrefs` 下，按 `<accountUuid>/<orgUuid>` 分开存（2026-11-30 实测：建一个分区、挪一条会话进去，全盘只有这个文件出现了分区 id 和名字）：
+
+- `dframe-group-scopes[scope]`：`groups`（`{id, name, mode}`）、`assignments`（`"code:local_<id>"` → 分区 id）、`order`（分区内手动排序）。
+- `dframe-code-sections[scope]`：`sections` 列表，内置的 pinned / routines / sessions 加每个分区一项（`kind: manual`，id 就是分区 id），带顺序、排序方式、折叠等显示设置。
+
+切号后新账号的 scope 是空的，所以会话传过去了、分区没跟过去（2026-11-30 实测：会话都传过去了，侧栏只剩内置的三个区）。旧账号那份不会被清，传火时照抄即可，不用像环境 star 那样在切号前快照。
+
+`sections.py` 的规则跟传火一致，传完 DST 跟 SRC 看到的一样：
+
+| 情况 | 处理 |
+|---|---|
+| SRC 见过的会话（有 local 或墓碑） | 归属以 SRC 为准；SRC 里没分区的，DST 也不留 |
+| DST 独有的会话（切号后新建的） | 归属原样留着；所在分区 SRC 有同名的就并进去，没有就把分区一起留下 |
+| 其余 DST 分区 | 不留，不然在别的账号删掉的分区，切回来又冒出来 |
+
+**只能在 CCD 退出后写**：CCD 把这份配置放在内存里，退出时写回盘。所以 `passfire.py` 只打印数字，真正写入由 `merge_presets` 的守护进程在 CCD 退出后、重开前调 `sections.apply(SRC, DST)`，结果记在 `~/.claude/ccd-preset-apply.log` 的「分区」那行；写之前整份配置备份到 `~/.claude/ccd-config-backup-<时间>.json`（这个文件里有 MCP server 配置，别外传）。SRC 有分区时，`--no-restart` 也会起守护进程等用户 Cmd+Q。手动补写：CCD 退出后 `sections.py <SRC> <DST> --apply`。
+
+2026-11-30 测到哪一步：在真实配置的副本上跑合并，DST 的两个 scope 和 SRC 完全一致、配置其余部分一字未变、文件权限仍是 600；守护进程整条链（延时退出 → 写分区 → 重开）用假 CCD 进程测过。**真实 CCD 退出 → 写入 → 重开后分区是否显示，还没跑过。**
+
 ## 五、对账 pin
 
 侧栏不直接用索引里的 `isStarred` 显示 Pinned，它有自己的 pin 存储（IndexedDB `https_claude.ai` 里的 `store:pin-state:dframe-starred-code`，`starredIds`）。切号重启后它从索引重新收 pin，2026-10-19 实测 27 条只收进 23 条：漏掉的 4 条索引里仍是 pinned、能搜到，就是不在 Pinned 区。不是按时间截断（最旧的 08-10 那条收进去了），原因不明。

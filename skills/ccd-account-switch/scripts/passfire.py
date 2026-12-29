@@ -10,11 +10,12 @@
 终端里没有锚点直接退出，不退回 leveldb（刚切完号时 leveldb 还在追写，2026-09-02 判反过两次）。
 SRC = 除 DST 外最后活动最近的那个账号目录。同账号下的空 org 目录不算。
 
-五步全是原有脚本的函数，本文件只负责串起来并把判断打印给人看：
+六步全是原有脚本的函数，本文件只负责串起来并把判断打印给人看：
   current.anchor / settle_org  → DST
   accounts.record_emails       → 邮箱账本（顺手记账，切号后旧账号邮箱只有这里有）
   pass_fire.main               → session 索引（先 dry 再 --go）
   merge_routines.main          → routine 注册表 + 掐灭其他目录
+  sections.main                → 侧栏自建分区和会话归属（只算数字；CCD 退出后由守护进程写 claude_desktop_config.json）
   merge_presets.main           → 环境选择器里自建的环境（按账号存在 ccd-session-presets.json）
 复核：传完再算一次"DST 里 SRC 已删的"，必须是 0。
 """
@@ -34,6 +35,7 @@ import current           # noqa: E402
 import merge_presets     # noqa: E402
 import merge_routines    # noqa: E402
 import pass_fire         # noqa: E402
+import sections          # noqa: E402
 
 ROOT = current.ROOT
 RESTART_AFTER = 30      # --go 后多少秒自动让 CCD 退出并重开；--no-restart 关掉，改为用户自己 Cmd+Q
@@ -110,8 +112,11 @@ def main():
     pass_fire.main(src_rel, dst_rel, go)
     print('routine 注册表:')
     merge_routines.main(src_rel, dst_rel, go)
+    print('侧栏分区:')
+    has_sections = sections.main(src_rel, dst_rel, go)
     print('环境（session preset）:')
-    merge_presets.main(src_rel, dst_rel, go, quit_after=None if '--no-restart' in sys.argv else RESTART_AFTER)
+    merge_presets.main(src_rel, dst_rel, go, quit_after=None if '--no-restart' in sys.argv else RESTART_AFTER,
+                       scopes=(src_rel, dst_rel) if has_sections else None)
 
     stale = pass_fire.ids(dst_dir, 'local_*.json') & pass_fire.ids(src_dir, 'deleted_*')
     src_seen = pass_fire.ids(src_dir, 'local_*.json') | pass_fire.ids(src_dir, 'deleted_*')
